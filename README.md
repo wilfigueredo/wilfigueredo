@@ -22,7 +22,7 @@ I use this GitHub profile as a technical portfolio and as a public record of my 
 C# • .NET • ASP.NET Core • REST APIs • Entity Framework Core • SQL Server • PostgreSQL • Redis • RabbitMQ • Docker
 
 **Architecture & Engineering Practices**  
-DDD • CQRS • Dependency Injection • Repository Pattern • Value Objects • Automated Testing • BDD • SpecFlow
+Clean Code • SOLID • Design Patterns • DDD • CQRS • Dependency Injection • Repository Pattern • Value Objects • Automated Testing • BDD • SpecFlow
 
 **AI Engineering**  
 RAG • Embeddings • Vector Search • Agents • Tool Calling • Semantic Kernel • LLM Integration
@@ -45,6 +45,7 @@ My public repositories span different stages of my career and technical learning
 - Academic and early skills-demonstration projects
 - Technical hiring challenges
 - .NET architecture and domain-modeling exercises
+- Clean Code, SOLID and Design Patterns
 - BDD with SpecFlow
 - DDD / CQRS-oriented applications
 - Full-stack experiments with Angular, React and Node.js
