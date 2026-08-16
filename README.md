@@ -27,16 +27,14 @@ Clean Code • SOLID • Design Patterns • DDD • CQRS • Dependency Injecti
 **AI Engineering**  
 RAG • Embeddings • Vector Search • Agents • Tool Calling • Semantic Kernel • LLM Integration
 
-## Featured projects
-
-### [BOSFramework-Core](https://github.com/wilfigueredo/BOSFramework-Core)
-A framework-oriented project exploring structured engineering practices for building and governing software and AI-assisted development workflows.
-
-### [BOS-AI-Copilot](https://github.com/wilfigueredo/BOS-AI-Copilot)
-An AI copilot project combining .NET, LLM integration, Semantic Kernel, tools and Retrieval-Augmented Generation concepts.
+## Featured public project
 
 ### [AI-ENGINEERING-LAB](https://github.com/wilfigueredo/AI-ENGINEERING-LAB)
 My hands-on AI Engineering laboratory, focused on learning and implementing practical concepts such as embeddings, RAG, vector retrieval, agents and LLM application patterns.
+
+## Current private work
+
+I am also developing private projects around **AI-assisted software engineering, agentic workflows and AI copilots**. Their source code is intentionally not public, while the engineering concepts, lessons and selected outcomes may be shared through Figueiredo Engineering.
 
 ## Engineering journey
 
