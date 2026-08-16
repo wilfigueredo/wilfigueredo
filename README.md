@@ -1,16 +1,73 @@
-## Hi there 👋
+# William Figueiredo
 
-<!--
-**wilfigueredo/wilfigueredo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering → AI Engineering
 
-Here are some ideas to get you started:
+Senior Software Engineer with **12+ years of professional experience** building backend systems, APIs and business applications in the .NET ecosystem. My current focus is expanding that engineering foundation into **AI Engineering**, with hands-on work in RAG, embeddings, agents, tool calling and LLM-powered applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I use this GitHub profile as a technical portfolio and as a public record of my evolution from traditional software engineering toward production-oriented AI systems.
+
+## Current focus
+
+- AI Engineering with .NET and C#
+- Retrieval-Augmented Generation (RAG)
+- Embeddings and vector search
+- AI agents and tool calling
+- Semantic Kernel
+- LLM application architecture
+- Software architecture, testing and maintainability
+
+## Core stack
+
+**Backend & Software Engineering**  
+C# • .NET • ASP.NET Core • REST APIs • Entity Framework Core • SQL Server • PostgreSQL • Redis • RabbitMQ • Docker
+
+**Architecture & Engineering Practices**  
+DDD • CQRS • Dependency Injection • Repository Pattern • Value Objects • Automated Testing • BDD • SpecFlow
+
+**AI Engineering**  
+RAG • Embeddings • Vector Search • Agents • Tool Calling • Semantic Kernel • LLM Integration
+
+## Featured projects
+
+### [BOSFramework-Core](https://github.com/wilfigueredo/BOSFramework-Core)
+A framework-oriented project exploring structured engineering practices for building and governing software and AI-assisted development workflows.
+
+### [BOS-AI-Copilot](https://github.com/wilfigueredo/BOS-AI-Copilot)
+An AI copilot project combining .NET, LLM integration, Semantic Kernel, tools and Retrieval-Augmented Generation concepts.
+
+### [AI-ENGINEERING-LAB](https://github.com/wilfigueredo/AI-ENGINEERING-LAB)
+My hands-on AI Engineering laboratory, focused on learning and implementing practical concepts such as embeddings, RAG, vector retrieval, agents and LLM application patterns.
+
+## Engineering journey
+
+My public repositories span different stages of my career and technical learning:
+
+- Academic and early skills-demonstration projects
+- Technical hiring challenges
+- .NET architecture and domain-modeling exercises
+- BDD with SpecFlow
+- DDD / CQRS-oriented applications
+- Full-stack experiments with Angular, React and Node.js
+- Current AI Engineering and LLM-based systems
+
+Older repositories are intentionally preserved and documented as **historical projects**, so the profile shows the progression of technologies, architecture practices and engineering maturity over time.
+
+## What I care about
+
+I am especially interested in projects where AI is treated as an **engineering problem**, not only as a prompt-writing exercise: architecture, retrieval quality, evaluation, observability, guardrails, testing, maintainability and integration with real business systems.
+
+## Figueiredo Engineering
+
+**Figueiredo Engineering** is the professional identity I use to share practical content and projects around the transition from **Software Engineering to AI Engineering**.
+
+I am building in public: studying, implementing, documenting and sharing the engineering decisions behind real projects.
+
+## Connect
+
+- Instagram: [Figueiredo Engineering](https://instagram.com/figueiredoengineering)
+- GitHub: [wilfigueredo](https://github.com/wilfigueredo)
+
+---
+
+**Software Engineering → AI Engineering**  
+Building software foundations for the AI era.
